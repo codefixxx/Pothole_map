@@ -1,4 +1,4 @@
-# PotholeMap
+[potholemap-launch.webm](https://github.com/user-attachments/assets/46f33a5a-c965-4d50-91ea-c0cb911e69da)# PotholeMap
 
 An end-to-end, production-grade civic infrastructure and road hazard management platform that connects citizens directly with municipal authorities. **PotholeMap** leverages automated PostGIS spatial containment, AI visual similarity vector matching (CLIP + pgvector), Redis/BullMQ background queueing, and a centralized State Machine lifecycle model to streamline defect reporting, triage, and resolution.
 
@@ -95,9 +95,10 @@ flowchart TD
 
 ---
 
-## Demo Video
+## Product Overview
 
-<!-- Drag and drop public/demo/potholemap-launch.webm here in GitHub's README editor -->
+[potholemap-launch.webm](https://github.com/user-attachments/assets/bb7ad1fc-e99e-4892-b059-94871bcb1004)
+
 
 ---
 
