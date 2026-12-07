@@ -95,22 +95,9 @@ flowchart TD
 
 ---
 
-## Screenshots
+## Demo Video
 
-### 1. Citizen Interface & Interactive Vector Map
-![Citizen Landing & Live Map](public/screenshots/01-landing-and-map.png)
-
-### 2. Officer Triage Queue & AI Duplicate Resolution
-![Officer Triage & AI Duplicate Detection](public/screenshots/02-officer-triage-and-duplicates.png)
-
-### 3. Executive Overview & SLA Escalation Dashboard
-![Admin Overview & SLA Escalation Alerts](public/screenshots/03-admin-overview-and-escalations.png)
-
-### 4. Jurisdiction Polygon Management & Municipalities Roster
-![Jurisdiction Polygon Boundaries & Municipalities Roster](public/screenshots/04-jurisdictions-and-municipalities.png)
-
-### 5. Immutable Platform Audit Logs
-![Immutable Platform Audit Logs](public/screenshots/05-immutable-audit-logs.png)
+<!-- Drag and drop public/demo/potholemap-launch.webm here in GitHub's README editor -->
 
 ---
 
